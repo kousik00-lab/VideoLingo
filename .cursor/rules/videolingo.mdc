@@ -1,0 +1,19 @@
+---
+description: VideoLingo project-specific Cursor conventions migrated from .cursorrules
+globs: **/*
+alwaysApply: true
+---
+
+# VideoLingo Project Rules
+
+1. Use block comments with this format for large sections:
+
+```
+# ------------
+# comment
+# ------------
+```
+
+2. Avoid complex inline function comments. Do not add type definitions inside function variable declarations.
+
+3. Use English for comments and print statements.
